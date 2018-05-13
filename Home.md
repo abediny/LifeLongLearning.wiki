@@ -6,5 +6,4 @@ http://aisel.aisnet.org/cgi/viewcontent.cgi?article=1099&context=pacis2017
 
 
 ## **Peer to Peer Adult Learning Engagement in Online Communities of Practice: Evidence from GitHub**
-This is a curated list of medical data for machine learning.
-This list is provided for informational purposes only, please make sure you respect any and all usage restrictions for any of the data listed here.
+Whilst the extant literature has already acknowledged the difference between offline adult learners and the online learners, few studies have explored factors which may facilitate or hinder peer to peer (P2P) adult engagement in online community of practice. Additionally, existing studies confirm the crucial role of P2P engagement in the learning process. However, questions remain unanswered as to what specific factors of the community of practice facilitate or hinder learning outcomes. Responding to these research questions, the present study (1) understands and explores the effect of P2P engagement in the community of practice and (2) explains how the quality of P2P engagement affects their interaction in a learning community. Participants who were actively engaged in online community of practice were interviewed to explore these questions. Latent Semantic Analysis (LSA) showed how P2P engagement describes adults' learning behaviour and learning outcomes. 
